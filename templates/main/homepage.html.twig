@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заголовок страницы</title>
+</head>
+<body>
+    <header>хедер</header>
+    <main>
+        <table border='1'>
+            <thead>
+                <tr>
+                    <td>name</td>
+                    <td>surname</td>
+                    <td>age</td>
+                    <td>city</td>
+                    <td>country</td>
+                    <td>email</td>
+                    <td>phone</td>
+                </tr>
+            </thead>
+            <tbody>
+            {% for client in clients %}
+                <tr>
+                    <td>{{client.name}}</td>
+                    <td>{{client.surname}}</td>
+                    <td>{{client.age}}</td>
+                    <td>{{client.city}}</td>
+                    <td>{{client.country}}</td>
+                    <td>{{client.email}}</td>
+                    <td>{{client.phone}}</td>
+                </tr>
+            {% endfor %}    
+            </tbody>
+        </table>
+    </main>
+    <footer>футер</footer>
+</body>
+</html>
